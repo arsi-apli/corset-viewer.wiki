@@ -38,6 +38,8 @@ Key points:
 ---
 
 ## 3. Tracing and Scanning the Panels
+<img width="1149" height="1920" alt="image" src="https://github.com/user-attachments/assets/faf2ba22-acda-446b-aef0-c0826265ca70" />
+
 
 Each panel is:
 
