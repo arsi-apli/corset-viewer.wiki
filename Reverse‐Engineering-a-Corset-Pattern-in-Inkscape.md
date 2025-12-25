@@ -1,5 +1,3 @@
-# Reverse-Engineering a Corset Pattern in Inkscape
-
 This page documents the workflow used to reverse-engineer a corset pattern from an existing, well-fitting corset and rebuild it as a clean, editable vector pattern in Inkscape.
 
 The goal is **not** to blindly copy an existing corset, but to extract its usable geometry, correct wear-related distortions, and arrive at a pattern that can be iterated, modified, and rebuilt.
