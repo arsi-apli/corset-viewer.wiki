@@ -13,6 +13,7 @@ The reference corset should:
 - fit extremely well on the body
 - be worn enough to represent real long-term use
 - match the intended silhouette (hourglass vs conical / inverted triangle)
+- **be something you are willing to destroy**😉
 
 **Important note:**  
 A heavily worn corset **cannot be copied directly**. Top and bottom edges are often deformed by wear and must be redesigned later.
