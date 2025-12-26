@@ -295,6 +295,7 @@ Each panel **must be a single top-level group**.
    - **Edit → XML Editor**
    - or `Ctrl + Shift + X`
 2. Select individual paths inside the panel group.
+![naming](https://github.com/user-attachments/assets/180fc567-6df0-4286-b81e-8b1a76d57e7c)
 
 ---
 
