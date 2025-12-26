@@ -44,7 +44,7 @@ Each panel is:
 
 - flattened as naturally as possible  
 - traced onto paper  
-- scanned at sufficient resolution  
+- scanned at sufficient resolution, 600 DPI is ideal
 
 Because the reference corset had been worn extensively, many panels were visibly deformed by use.  
 To compensate for this, the **center bone channel of each panel was used as a geometric reference**.
