@@ -209,6 +209,8 @@ To create a midpoint reference between two waist tape markers:
 This midpoint becomes the **waist reference point** for that seam.
 
 Repeat for both left and right seams.
+![waist_line](https://github.com/user-attachments/assets/f475690b-4f73-4b41-9b18-e16fae65ae26)
+
 
 ---
 
