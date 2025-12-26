@@ -155,14 +155,15 @@ Each panel must contain **separate paths** with clear semantic meaning.
 
 To create a midpoint reference between two waist tape markers:
 
-1. Select **Node Tool (N)**
-2. Select the two nodes marking the waist tape on one seam
-3. Draw a short helper line between them (Pen Tool)
-4. Select that helper line
-5. Use **Path → Insert Node** to add a node in the middle  
+1. Draw a short helper line between waist tape marks (Pen Tool)
+2. Select that helper line
+3. Use **Path → Insert Node** to add a node in the middle  
    *(or double-click the segment)*
-
 This midpoint becomes the **waist reference point** for that seam.
+4. Enable snap mode
+4. Create waist line with Pen Tool (click to create start node, click to create end node, enter to finalize line)
+
+
 
 Repeat for both left and right seams.
 ![waist_line](https://github.com/user-attachments/assets/f475690b-4f73-4b41-9b18-e16fae65ae26)
