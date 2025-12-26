@@ -211,6 +211,7 @@ waist_right
 tape_reference
 
 They are used only for deriving the waist line and validation.
+![marks](https://github.com/user-attachments/assets/96784c75-1dfc-486c-bc0f-3b5fbf556df2)
 
 ---
 
