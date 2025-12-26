@@ -80,19 +80,140 @@ These inaccuracies are normal and are addressed later during digital cleanup and
 
 ## 4. Rebuilding Panels in Inkscape
 
-Each panel is rebuilt as a clean vector shape in Inkscape.
+Once the panels have been traced on paper and scanned, the next step is to rebuild them as clean, structured vector geometry in Inkscape.
 
-Workflow:
-- one panel = one vector shape
-- each panel is handled independently
-- no seam allowances are added at this stage
+At this stage, accuracy and consistency are more important than visual smoothness.
 
-Critical rules:
-- **seam lengths between adjacent panels must match**
-- geometry is adjusted by moving curves and handles, not by freehand distortion
-- panel heights may differ between left and right seams (this is normal)
+---
 
-At this stage, the pattern is still a *raw geometric reconstruction*.
+### 4.1 Importing and scaling the scan
+
+Panel scans are ideally saved as **JPG** files and either opened directly in Inkscape or imported into an existing document.
+
+After opening the scan:
+
+1. Open **Document Properties** (`Ctrl+Shift+D`) and confirm the working units (typically mm).
+2. Open **Transform** (`Ctrl+Shift+M`) → *Scale*.
+3. Set scale according to scan DPI:
+   - **600 DPI → scale = 16**
+   - **300 DPI → scale = 8**
+4. Enable **Scale proportionally**.
+5. Click **Apply**.
+
+After scaling:
+- use the **Measure tool (`M`)** to measure the graph paper inserted during scanning
+- verify that the measured size matches the real-world dimensions
+
+If the scale does not match:
+- stop here and correct it
+- do not continue tracing on an incorrectly scaled scan
+
+---
+
+### 4.2 File structure: one panel per file
+
+At the beginning, it is strongly recommended to work with:
+
+- **one panel = one Inkscape file**
+
+This simplifies:
+- tracing
+- geometry cleanup
+- later comparison between panels
+
+Panels can be merged into a single document only after their geometry is finalized.
+
+---
+
+### 4.3 Snapping and preparation
+
+Before tracing:
+
+- enable snapping
+- enable snapping to nodes and paths
+- lock the scanned image layer
+
+This ensures clean joins and predictable geometry.
+
+---
+
+### 4.4 Tracing strategy (important)
+
+Panels are **not drawn as a single closed path**.
+
+Instead, each panel is built from **explicit, meaningful segments**:
+
+- waist line
+- upper half of left seam
+- lower half of left seam
+- upper half of right seam
+- lower half of right seam
+- top edge curve
+- bottom edge curve
+
+This structure is required both for clarity and for compatibility with the `corset-viewer` tool.
+
+Do **not** merge these segments into one path at this stage.
+
+---
+
+### 4.5 Drawing the panel geometry
+
+Use the **Pen tool** (`B`) to draw straight reference lines first:
+
+1. Draw straight seam segments and edges.
+2. Place nodes deliberately where:
+   - the waist line crosses a seam
+   - a curve logically begins or ends
+
+Once the straight geometry is in place:
+
+- switch to the **Node tool** (`N`)
+- convert nodes to smooth where appropriate
+- pull Bézier handles from nodes to form curves  
+  (`Shift + left mouse drag`)
+
+Curves are created by adjusting node handles, **not** by freehand drawing.
+
+> The goal is controlled geometry, not artistic smoothness.
+
+---
+
+### 4.6 Creating the waist line
+
+The waist line is derived from the marked waist tape reference.
+
+Once all seam and edge curves are drawn:
+
+1. Identify the waist tape position on the scan.
+2. Create a straight waist line intersecting the left and right seam at the correct height.
+3. Use this line to:
+   - split seams into upper and lower segments
+   - align the panel vertically
+
+This waist line becomes the primary reference for:
+- later alignment of panels
+- circumference calculations
+- interaction with `corset-viewer`
+
+> Do not attempt to “eyeball” the waist line.  
+> It must be explicitly defined in the geometry.
+
+*A GIF demonstrating this step should be placed here.*
+
+---
+
+### 4.7 Panel structure required by `corset-viewer`
+
+For compatibility with the `corset-viewer` tool, each panel must follow a consistent structure:
+
+- panel geometry must be grouped
+- waist line must be explicitly identifiable
+- decorative or annotation elements must be separate
+
+A recommended structure:
+
+
 
 ---
 
