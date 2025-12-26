@@ -151,7 +151,7 @@ Each panel must contain **separate paths** with clear semantic meaning.
 
 ---
 
-## 4.4 Creating a Midpoint Between Two Nodes
+## 4.4 Deriving the Waist Line
 
 To create a midpoint reference between two waist tape markers:
 
@@ -214,26 +214,8 @@ They are used only for deriving the waist line and validation.
 
 ---
 
-## 4.7 Deriving the Waist Line
 
-The waist line is **derived**, not traced.
-
-1. Ensure both seam midpoints exist
-2. Enable snapping
-3. Use **Pen Tool (B)**
-4. Snap from left midpoint to right midpoint
-5. Create the `waist_line` path
-
-Verification:
-- Use **Measure Tool (M)** to measure waist width
-- Waist tape width should be similar across all panels
-- ±1 mm deviation is acceptable
-
-Final waist alignment can be fine-tuned later when panels are assembled together.
-
----
-
-## 4.8 Moving or Reshaping Geometry Without Breaking the Panel
+## 4.7 Moving or Reshaping Geometry Without Breaking the Panel
 
 ⚠️ **This is critical.**
 
@@ -275,7 +257,7 @@ To narrow or widen a panel:
 
 ---
 
-## 4.9 Practical Notes and Expected Errors
+## 4.8 Practical Notes and Expected Errors
 
 - Mesh or very soft fabrics often cannot be scanned directly
 - Tracing to paper first yields more stable geometry
