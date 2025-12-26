@@ -212,6 +212,34 @@ For compatibility with the `corset-viewer` tool, each panel must follow a consis
 - decorative or annotation elements must be separate
 
 A recommended structure:
+panel_X
+├─ geometry
+│ ├─ seam_left_upper
+│ ├─ seam_left_lower
+│ ├─ seam_right_upper
+│ ├─ seam_right_lower
+│ ├─ top_edge
+│ ├─ bottom_edge
+│ └─ waist_line
+├─ annotations
+└─ construction
+
+Only elements inside `geometry` are used by the viewer.
+
+---
+
+### 4.8 Practical notes
+
+- Do not add seam allowances at this stage.
+- Do not smooth curves to “look nice”.
+- Maintain seam length consistency between adjacent panels.
+- Small geometric errors (±1 mm) are acceptable and expected.
+- Final refinement happens through mock-ups, not in 2D alone.
+
+---
+
+*A short GIF showing the tracing of a single panel should be placed near sections 4.4–4.5.*
+
 
 
 
