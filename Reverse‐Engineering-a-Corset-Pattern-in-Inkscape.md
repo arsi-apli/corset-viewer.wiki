@@ -176,7 +176,7 @@ Repeat for both left and right seams.
 
 2. Initial tracing:
    - Use **Pen Tool (B)**
-   - Draw straight segments following the panel edges
+   - Draw straight segments following the panel edges (click to create start node, click to create end node, enter to finalize line)
 
 3. Convert to curves:
    - Switch to **Node Tool (N)**
