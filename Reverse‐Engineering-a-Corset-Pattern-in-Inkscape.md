@@ -270,6 +270,99 @@ These errors are normal and should be corrected **after panel assembly**, not pe
 
 ---
 
+## 4.9 Preparing a Panel for Corset Viewer and Assembly into a Combined SVG
+
+Before a panel can be used in **Corset Viewer** and later assembled into a combined corset SVG, it must be properly grouped and its elements must use **strictly defined IDs**.
+
+---
+
+### Grouping the Panel
+
+1. Make sure the SVG file contains **only one panel**.
+2. Select **all elements** of the panel:
+   - `Ctrl + A`
+3. Group them:
+   - Right click → **Group**
+   - or `Ctrl + G`
+
+Each panel **must be a single top-level group**.
+
+---
+
+### Opening the XML Editor
+
+1. Open:
+   - **Edit → XML Editor**
+   - or `Ctrl + Shift + X`
+2. Select individual paths inside the panel group.
+
+---
+
+### Required ID Naming Convention
+
+Each functional element of the panel must have a **unique and correctly named ID** so that Corset Viewer can recognize and interpret it.
+
+#### Example: Panel **C**
+
+| Element | ID |
+|------|----|
+| Waist line | `C_WAIST` |
+| Seam to panel **B** (upper part) | `CB_UP` |
+| Seam to panel **B** (lower part) | `CB_DOWN` |
+| Seam to panel **D** (upper part) | `CD_UP` |
+| Seam to panel **D** (lower part) | `CD_DOWN` |
+| Top edge curve | `C_TOP` |
+| Bottom edge curve | `C_BOTTOM` |
+
+> The prefix **always matches the panel letter**.
+
+---
+
+### Special Seam Naming Rules
+
+Some seams use special prefixes to indicate their structural role:
+
+| Seam Type | Prefix |
+|---------|--------|
+| Front busk / zipper seam | `AA_` |
+| Back lacing seam | `FF_` |
+
+#### Examples
+
+- Front seam upper: `AA_UP`
+- Front seam lower: `AA_DOWN`
+- Back lacing seam upper: `FF_UP`
+- Back lacing seam lower: `FF_DOWN`
+
+---
+
+### Important Notes
+
+- **Do not merge seams into a single path.**
+  Each seam must be split into:
+  - upper part (`_UP`)
+  - lower part (`_DOWN`)
+- **Waist line must be a separate path** (`*_WAIST`)
+- Top and bottom edges must be separate paths (`*_TOP`, `*_BOTTOM`)
+- IDs are **case-sensitive**
+- Only elements with correct IDs are processed by Corset Viewer
+
+---
+
+### Result
+
+After this step:
+
+- The panel is structurally valid
+- Corset Viewer can:
+  - detect seam relationships
+  - align panels by waist line
+  - visualize the corset layout
+- The panel is ready to be imported into a **combined corset SVG**
+
+
+---
+
 ## 5. Waist Line as the Primary Reference
 
 The waist line is the **single most important constraint** in the pattern.
