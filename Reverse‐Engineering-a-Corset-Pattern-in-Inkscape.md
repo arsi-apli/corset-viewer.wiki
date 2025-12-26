@@ -78,170 +78,208 @@ These inaccuracies are normal and are addressed later during digital cleanup and
 
 ---
 
-## 4. Rebuilding Panels in Inkscape
+# 4. Digitizing Panels in Inkscape
 
-Once the panels have been traced on paper and scanned, the next step is to rebuild them as clean, structured vector geometry in Inkscape.
-
-At this stage, accuracy and consistency are more important than visual smoothness.
+This section describes how to convert scanned corset panels into clean, structured vector geometry suitable for further processing and for use with the **corset-viewer** tool.
 
 ---
 
-### 4.1 Importing and scaling the scan
+## 4.1 Importing and Scaling the Scan
 
-Panel scans are ideally saved as **JPG** files and either opened directly in Inkscape or imported into an existing document.
+1. Scan the traced panel at a known DPI  
+   - Recommended: **600 DPI**  
+   - Minimum usable: **300 DPI**
 
-After opening the scan:
+2. Open the scan in Inkscape:
+   - Open the JPG directly, or
+   - Import it into an existing document
 
-1. Open **Document Properties** (`Ctrl+Shift+D`) and confirm the working units (typically mm).
-2. Open **Transform** (`Ctrl+Shift+M`) → *Scale*.
-3. Set scale according to scan DPI:
-   - **600 DPI → scale = 16**
-   - **300 DPI → scale = 8**
-4. Enable **Scale proportionally**.
-5. Click **Apply**.
+3. Set document units:
+   - Open **Document Properties** (`Ctrl + Shift + D`)
+   - Set units to **mm**
 
-After scaling:
-- use the **Measure tool (`M`)** to measure the graph paper inserted during scanning
-- verify that the measured size matches the real-world dimensions
+4. Scale the scanned image to real size:
+   - Select the scanned image
+   - Open **Transform** (`Ctrl + Shift + M`)
+   - Use **Scale**
+     - **600 DPI → 16 %**
+     - **300 DPI → 32 %**
+   - Enable **Scale proportionally**
+   - Apply
 
-If the scale does not match:
-- stop here and correct it
-- do not continue tracing on an incorrectly scaled scan
+5. Verify scale correctness:
+   - Use **Measure Tool** (`M`)
+   - Measure the squared paper included in the scan
+   - Dimensions must match real-world values
 
----
-
-### 4.2 File structure: one panel per file
-
-At the beginning, it is strongly recommended to work with:
-
-- **one panel = one Inkscape file**
-
-This simplifies:
-- tracing
-- geometry cleanup
-- later comparison between panels
-
-Panels can be merged into a single document only after their geometry is finalized.
+> Always include a piece of squared paper in the scan to verify scale accuracy after import.
 
 ---
 
-### 4.3 Snapping and preparation
+## 4.2 File Structure and Organization
 
-Before tracing:
+Recommended workflow:
 
-- enable snapping
-- enable snapping to nodes and paths
-- lock the scanned image layer
+- **One panel = one SVG file**
+- Each file contains:
+  - Only geometry relevant to that panel
+  - No merged paths
+  - No decorative labels
 
-This ensures clean joins and predictable geometry.
-
----
-
-### 4.4 Tracing strategy (important)
-
-Panels are **not drawn as a single closed path**.
-
-Instead, each panel is built from **explicit, meaningful segments**:
-
-- waist line
-- upper half of left seam
-- lower half of left seam
-- upper half of right seam
-- lower half of right seam
-- top edge curve
-- bottom edge curve
-
-This structure is required both for clarity and for compatibility with the `corset-viewer` tool.
-
-Do **not** merge these segments into one path at this stage.
+This keeps geometry stable and compatible with scripting and later assembly.
 
 ---
 
-### 4.5 Drawing the panel geometry
+## 4.3 Required Geometry for Each Panel
 
-Use the **Pen tool** (`B`) to draw straight reference lines first:
+Each panel must contain **separate paths** with clear semantic meaning.
 
-1. Draw straight seam segments and edges.
-2. Place nodes deliberately where:
-   - the waist line crosses a seam
-   - a curve logically begins or ends
+**Mandatory paths:**
+- `waist_line`
+- `seam_left_upper`
+- `seam_left_lower`
+- `seam_right_upper`
+- `seam_right_lower`
+- `top_edge`
+- `bottom_edge`
 
-Once the straight geometry is in place:
+⚠️ **Never merge these paths into a single curve.**
 
-- switch to the **Node tool** (`N`)
-- convert nodes to smooth where appropriate
-- pull Bézier handles from nodes to form curves  
-  (`Shift + left mouse drag`)
 
-Curves are created by adjusting node handles, **not** by freehand drawing.
-
-> The goal is controlled geometry, not artistic smoothness.
 
 ---
 
-### 4.6 Creating the waist line
+## 4.4 Tracing the Panel Geometry
 
-The waist line is derived from the marked waist tape reference.
+1. Enable snapping:
+   - Snap to nodes
+   - Snap to paths
 
-Once all seam and edge curves are drawn:
+2. Initial tracing:
+   - Use **Pen Tool (B)**
+   - Draw straight segments following the panel edges
 
-1. Identify the waist tape position on the scan.
-2. Create a straight waist line intersecting the left and right seam at the correct height.
-3. Use this line to:
-   - split seams into upper and lower segments
-   - align the panel vertically
+3. Convert to curves:
+   - Switch to **Node Tool (N)**
+   - Select a node
+   - Hold **Shift + Left Mouse Button**
+   - Drag to pull Bézier handles
 
-This waist line becomes the primary reference for:
-- later alignment of panels
-- circumference calculations
-- interaction with `corset-viewer`
+4. Shape refinement:
+   - Adjust curves gradually
+   - Avoid changing seam lengths after tracing
 
-> Do not attempt to “eyeball” the waist line.  
-> It must be explicitly defined in the geometry.
-
-*A GIF demonstrating this step should be placed here.*
-
----
-
-### 4.7 Panel structure required by `corset-viewer`
-
-For compatibility with the `corset-viewer` tool, each panel must follow a consistent structure:
-
-- panel geometry must be grouped
-- waist line must be explicitly identifiable
-- decorative or annotation elements must be separate
-
-A recommended structure:
-panel_X
-├─ geometry
-│ ├─ seam_left_upper
-│ ├─ seam_left_lower
-│ ├─ seam_right_upper
-│ ├─ seam_right_lower
-│ ├─ top_edge
-│ ├─ bottom_edge
-│ └─ waist_line
-├─ annotations
-└─ construction
-
-Only elements inside `geometry` are used by the viewer.
+> Geometry stability is more important than visual smoothness at this stage.
 
 ---
 
-### 4.8 Practical notes
+## 4.5 Marking Waist Tape and Reference Lines
 
-- Do not add seam allowances at this stage.
-- Do not smooth curves to “look nice”.
-- Maintain seam length consistency between adjacent panels.
-- Small geometric errors (±1 mm) are acceptable and expected.
-- Final refinement happens through mock-ups, not in 2D alone.
+During tracing, add **temporary reference marks**:
+
+- Short horizontal marks where the **waist tape** was located
+- Optional reference marks for:
+  - Adhesive tape
+  - Center alignment
+
+These marks should live in a **separate helper group**, for example:
+
+/markers
+waist_left
+waist_right
+tape_reference
+
+They are used only for deriving the waist line and validation.
 
 ---
 
-*A short GIF showing the tracing of a single panel should be placed near sections 4.4–4.5.*
+## 4.6 Creating a Midpoint Between Two Nodes
 
+To create a midpoint reference between two waist tape markers:
 
+1. Select **Node Tool (N)**
+2. Select the two nodes marking the waist tape on one seam
+3. Draw a short helper line between them (Pen Tool)
+4. Select that helper line
+5. Use **Path → Insert Node** to add a node in the middle  
+   *(or double-click the segment)*
 
+This midpoint becomes the **waist reference point** for that seam.
+
+Repeat for both left and right seams.
+
+---
+
+## 4.7 Deriving the Waist Line
+
+The waist line is **derived**, not traced.
+
+1. Ensure both seam midpoints exist
+2. Enable snapping
+3. Use **Pen Tool (B)**
+4. Snap from left midpoint to right midpoint
+5. Create the `waist_line` path
+
+Verification:
+- Use **Measure Tool (M)** to measure waist width
+- Waist tape width should be similar across all panels
+- ±1 mm deviation is acceptable
+
+Final waist alignment can be fine-tuned later when panels are assembled together.
+
+---
+
+## 4.8 Moving or Reshaping Geometry Without Breaking the Panel
+
+⚠️ **This is critical.**
+
+When adjusting any part of a panel, **never move a single node in isolation**.
+
+### General Rule
+
+Any geometric change must include **all curves that share that boundary**.
+
+### Example: Moving the lower-left corner of a panel
+
+To move the lower-left corner safely:
+
+1. Switch to **Node Tool (N)**
+2. Hold **Shift**
+3. Select:
+   - Nodes on the **left lower seam**
+   - Nodes on the **bottom edge**
+4. Use **drag selection** to include *all relevant nodes*
+5. Move them together
+
+This ensures:
+- Seam length is preserved
+- Bottom curve remains continuous
+- Panel does not tear apart geometrically
+
+---
+
+### Example: Narrowing or widening a panel
+
+To narrow or widen a panel:
+
+- Select **both seams**
+- Include **upper and lower seam halves**
+- Include waist line node if affected
+- Move nodes symmetrically
+
+> If a node belongs to multiple curves conceptually, it must be moved together with all related nodes.
+
+---
+
+## 4.9 Practical Notes and Expected Errors
+
+- Mesh or very soft fabrics often cannot be scanned directly
+- Tracing to paper first yields more stable geometry
+- Expect:
+  - ±1 mm error from pen offset
+  - Minor scan distortion
+
+These errors are normal and should be corrected **after panel assembly**, not per panel.
 
 ---
 
