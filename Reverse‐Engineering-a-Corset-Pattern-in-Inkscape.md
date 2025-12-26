@@ -106,6 +106,8 @@ This section describes how to convert scanned corset panels into clean, structur
      - **300 DPI → 32 %**
    - Enable **Scale proportionally**
    - Apply
+![import (2)](https://github.com/user-attachments/assets/a5e9a50e-96f9-4cf6-9664-9223cde3037e)
+
 
 5. Verify scale correctness:
    - Use **Measure Tool** (`M`)
