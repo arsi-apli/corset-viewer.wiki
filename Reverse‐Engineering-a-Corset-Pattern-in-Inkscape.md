@@ -189,6 +189,7 @@ Repeat for both left and right seams.
    - Avoid changing seam lengths after tracing
 
 > Geometry stability is more important than visual smoothness at this stage.
+![panel_tracing](https://github.com/user-attachments/assets/35bfb2a1-5831-446f-9d90-c80cbfb7065d)
 
 ---
 
