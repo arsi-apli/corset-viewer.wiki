@@ -40,19 +40,29 @@ Key points:
 ## 3. Tracing and Scanning the Panels
 <img width="800" height="1337" alt="image" src="https://github.com/user-attachments/assets/faf2ba22-acda-446b-aef0-c0826265ca70" />
 
-
 Each panel is:
 
-- flattened as naturally as possible
-- traced onto paper
-- scanned at sufficient resolution
+- flattened as naturally as possible  
+- traced onto paper  
+- scanned at sufficient resolution  
 
-Practical observations:
-- mesh or very soft materials often cannot be scanned directly
-- tracing to paper first yields more stable geometry
-- expect ±1 mm error from pen offset and scanning
+Because the reference corset had been worn extensively, many panels were visibly deformed by use.  
+To compensate for this, the **center bone channel of each panel was used as a geometric reference**.
 
-These errors are **normal** and will be accounted for later.
+Before tracing:
+- the panel was aligned so that the center bone channel was straightened into a flat plane
+- a ruler was used to visually align the channel as a straight vertical reference
+- the rest of the panel was then flattened relative to this corrected center line
+
+This helps remove curvature introduced by long-term wear and restores the panel’s intended vertical geometry before digitization.
+
+### Practical observations
+
+- mesh or very soft materials often cannot be scanned directly  
+- tracing to paper first yields more stable geometry  
+- expect ±1 mm error from pen offset and scanning  
+
+These inaccuracies are normal and are addressed later during digital cleanup and pattern iteration.
 
 ---
 
