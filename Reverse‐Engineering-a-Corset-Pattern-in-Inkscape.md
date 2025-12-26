@@ -44,17 +44,29 @@ Each panel is:
 
 - flattened as naturally as possible  
 - traced onto paper  
-- scanned at sufficient resolution, 600 DPI is ideal
+- scanned at sufficient resolution  
 
 Because the reference corset had been worn extensively, many panels were visibly deformed by use.  
 To compensate for this, the **center bone channel of each panel was used as a geometric reference**.
 
 Before tracing:
-- the panel was aligned so that the center bone channel was straightened into a flat plane
-- a ruler was used to visually align the channel as a straight vertical reference
-- the rest of the panel was then flattened relative to this corrected center line
+- the panel was aligned so that the center bone channel was straightened into a flat plane  
+- a ruler was used to visually align the channel as a straight vertical reference  
+- the rest of the panel was then flattened relative to this corrected center line  
 
 This helps remove curvature introduced by long-term wear and restores the panel’s intended vertical geometry before digitization.
+
+### Scan scale verification
+
+Before scanning, it is strongly recommended to place a **piece of graph paper** (or any paper with a known grid size) into the empty area of the scanner bed.
+
+After importing the scan into Inkscape:
+- verify that the grid dimensions match their real-world measurements  
+- confirm that the scan has not been scaled by the scanner software or driver  
+<img width="800" height="383" alt="image" src="https://github.com/user-attachments/assets/1a7436e5-dd2c-4c1e-9a4b-326e94d6e403" />
+
+
+This simple step makes it easy to detect and correct scaling errors before any vector tracing begins.
 
 ### Practical observations
 
