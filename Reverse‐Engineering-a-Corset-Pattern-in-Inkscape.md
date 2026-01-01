@@ -257,6 +257,7 @@ To narrow or widen a panel:
 - Move nodes symmetrically
 
 > If a node belongs to multiple curves conceptually, it must be moved together with all related nodes.
+![widening](https://github.com/user-attachments/assets/74bc3c18-e3f3-450c-b5ad-ba8f59680790)
 
 ---
 
