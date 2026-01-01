@@ -237,6 +237,8 @@ To move the lower-left corner safely:
    - Nodes on the **bottom edge**
 4. Use **drag selection** to include *all relevant nodes*
 5. Move them together
+![moveLowerLeft](https://github.com/user-attachments/assets/8933f005-9b8f-4454-beca-949e62548ef8)
+
 
 This ensures:
 - Seam length is preserved
