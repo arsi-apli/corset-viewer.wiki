@@ -1,8 +1,23 @@
+## Introduction
+
 This page documents the workflow used to reverse-engineer a corset pattern from an existing, well-fitting corset and rebuild it as a clean, editable vector pattern in Inkscape.
 
-The goal is **not** to blindly copy an existing corset, but to extract its usable geometry, correct wear-related distortions, and arrive at a pattern that can be iterated, modified, and rebuilt.
+The goal is not to blindly copy an existing corset, but to extract its usable geometry, correct wear-related distortions, and arrive at a pattern that can be iterated, modified, and rebuilt.
 
-This workflow assumes prior knowledge of corset construction and patternmaking basics.
+Although the process is demonstrated using a physically worn corset as the reference object, the same workflow can also be applied to:
+- digitizing paper patterns
+- reconstructing patterns from printed or scanned PDFs
+- refining existing digital patterns with unclear or degraded geometry
+
+In these cases, the reference is a 2D pattern source rather than a finished garment.  
+The core principles remain the same:
+- accurate reconstruction of panel geometry
+- establishing the waist line as the primary geometric constraint
+- assembling panels into a combined layout
+- redesigning top and bottom edges in a controlled, visual way
+
+This workflow assumes prior knowledge of corset construction and basic patternmaking concepts.
+
 
 ---
 
