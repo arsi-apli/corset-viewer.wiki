@@ -261,6 +261,39 @@ When adjusting any part of a panel, **never move a single node in isolation**.
 
 Any geometric change must include **all curves that share that boundary**.
 
+---
+
+### Seam length consistency
+
+Every seam in a corset pattern must match its neighboring seam **in total length**.
+
+When reshaping geometry:
+- seam lengths must remain equal between adjacent panels
+- changes to curvature must not introduce stretching or shortening on only one side
+
+Breaking seam-length equality will result in:
+- panels that cannot be sewn together cleanly
+- forced easing during construction
+- unintended distortion of the final garment
+
+---
+
+### Checking seam lengths
+
+The current seam length can be verified using **corset-viewer**:
+
+- Inspect the seam-length information displayed by corset-viewer
+- Compare corresponding seams (e.g. B–C vs. C–B)
+
+This allows immediate detection of:
+- accidental length changes
+- asymmetrical adjustments
+- cumulative errors introduced during multiple edits
+
+Seam length checks should be performed **after every meaningful geometric modification**.
+
+---
+
 ### Example: Moving the lower-left corner of a panel
 
 To move the lower-left corner safely:
