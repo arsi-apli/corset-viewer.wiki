@@ -15,6 +15,25 @@ The reference corset should:
 - match the intended silhouette (hourglass vs conical / inverted triangle)
 - **be something you are willing to destroy**😉
 
+### Important note: Waist line as the primary geometric constraint
+
+**The waist line is the single most important constraint in the pattern.**
+
+It is the only horizontal reference that directly controls the global geometry of the corset and the angular relationship between panels. All other curves (top and bottom edges) are secondary and may be redesigned if necessary — the waist line must not be guessed.
+
+Because of this, the waist line should also be used as a *filter* when deciding whether an existing corset is suitable as a reference for reverse-engineering.
+
+A corset may *not* be a good candidate if:
+- the waist tape position is no longer clearly identifiable
+- the waist area is heavily distorted by long-term wear
+- the corset has been repeatedly tightened asymmetrically
+- the original waist measurement is unknown or inconsistent
+
+If the waist line cannot be reliably reconstructed, the resulting pattern geometry will be compromised regardless of how accurately the panel outlines are traced.
+
+For worn corsets, the waist line should always be reconstructed from multiple indicators (visible waist tape marks, secondary reference tape, symmetry checks across panels), and validated across all panels before proceeding further.
+
+
 **Important note:**  
 A heavily worn corset **cannot be copied directly**. Top and bottom edges are often deformed by wear and must be redesigned later.
 
