@@ -285,6 +285,9 @@ The current seam length can be verified using **corset-viewer** or directly in *
 **Using corset-viewer:**
 - Inspect the seam-length information displayed by corset-viewer
 - This is the most reliable way to validate seam consistency across the entire pattern
+<img width="1329" height="735" alt="image" src="https://github.com/user-attachments/assets/4db999c0-5d8e-4c8f-b160-3ffb73d245ef" />
+<img width="1330" height="738" alt="image" src="https://github.com/user-attachments/assets/879ef2e7-34a1-43ed-8b0b-5f5fb3c47b7b" />
+
 
 **Using Inkscape:**
 - Select the seam path
