@@ -280,10 +280,23 @@ Breaking seam-length equality will result in:
 
 ### Checking seam lengths
 
-The current seam length can be verified using **corset-viewer**:
+The current seam length can be verified using **corset-viewer** or directly in **Inkscape**.
 
+**Using corset-viewer:**
 - Inspect the seam-length information displayed by corset-viewer
-- Compare corresponding seams (e.g. B–C vs. C–B)
+- This is the most reliable way to validate seam consistency across the entire pattern
+
+**Using Inkscape:**
+- Select the seam path
+- Use  
+  `Extensions → Visualize Path → Measure Path`
+- Read the reported path length
+- Repeat the measurement on the corresponding seam of the adjacent panel
+
+⚠️ **Important:**  
+Before measuring a seam, always **remove the previous measurement** (delete the generated measurement object).  
+Otherwise, multiple measurements will accumulate.
+
 
 This allows immediate detection of:
 - accidental length changes
