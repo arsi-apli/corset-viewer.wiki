@@ -648,6 +648,8 @@ Before printing the full set:
 - Perform a **test print**
 - Measure a known reference (e.g. calibration square or known panel dimension)
 - Verify that dimensions are correct
+<img width="593" height="822" alt="image" src="https://github.com/user-attachments/assets/24a6c823-86c9-4007-b834-513cade4cf77" />
+
 
 ---
 
