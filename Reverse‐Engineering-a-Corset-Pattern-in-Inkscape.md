@@ -682,3 +682,8 @@ It is **not** a physics simulator and does not replace mock-ups.
 - Seam lengths matter more than visual smoothness
 - Apparent 2D imperfections often represent correct 3D behavior
 - Mock-ups are mandatory
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/1b38c67f-89af-4a7b-a704-da9eaef084d7" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/6d9c579d-0c18-42e3-b068-32acd00fbe3b" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/7f49b770-bd6f-453e-bd8e-bfdf512c0860" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/419ba564-46f5-483c-9cd2-fc12cdd827bc" />
+
