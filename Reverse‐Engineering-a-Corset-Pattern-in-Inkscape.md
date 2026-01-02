@@ -387,6 +387,75 @@ After this step:
 
 ---
 
+## 4.10 Assembly into a Combined SVG
+
+Once all panels are prepared, grouped, and correctly labeled (see 4.9), the next step is to assemble them into a single combined SVG document.
+
+### Creating the combined document
+1. Create a new empty SVG document in Inkscape.
+2. Copy each **panel group** (A–F) from its individual SVG file and paste it into the new document.
+3. Keep each panel as a separate group — do not ungroup or merge paths at this stage.
+
+At this point, the document represents the full corset layout and can be used both for visual inspection and for tools such as **corset-viewer**.
+
+---
+
+### Aligning panels using the waist line
+All panels must be aligned using their **waist line** as the primary reference:
+
+- Align panels horizontally so that all waist lines lie on the same straight line.
+- Do **not** attempt to align top or bottom edges globally.
+- The waist line is the only guaranteed geometric invariant.
+
+This step ensures that angular relationships between panels remain correct.
+
+---
+
+### Fine adjustment using secondary reference marks
+If the exact waist tape position was ambiguous on some panels, fine alignment can be refined using the **secondary reference tape marks** (adhesive tape used before disassembly):
+
+- Place neighboring panels next to each other (e.g. B–C, C–D).
+- Visually compare the position of:
+  - waist line
+  - secondary tape marks
+- Apply very small vertical adjustments if needed.
+
+Minor deviations (±1 mm) are acceptable and expected due to:
+- pen offset during tracing
+- scanning inaccuracies
+- material deformation in worn corsets
+
+The goal is **consistency across panels**, not mathematical perfection.
+
+---
+
+### Preserving seam geometry (important)
+While adjusting panel positions, always follow the rules defined in **4.7**:
+
+- Do not change seam lengths unintentionally.
+- When moving nodes, select all related nodes across:
+  - seam halves
+  - adjacent curves
+- Avoid modifying one side of a seam independently from the other.
+
+Any adjustment that breaks seam-length equality must be corrected immediately.
+
+---
+
+### Result
+After this step, the combined SVG should:
+- show a smooth, continuous waist line across all panels
+- allow visual evaluation of top and bottom edge continuity
+- represent the true geometric structure of the corset
+
+This combined document becomes the basis for:
+- silhouette evaluation
+- top/bottom edge redesign
+- mock-up preparation
+- further iterations (V2, V3, etc.)
+
+---
+
 ## 5. Waist Line as the Primary Reference
 
 The waist line is the **single most important constraint** in the pattern.
