@@ -63,7 +63,7 @@ Before scanning, it is strongly recommended to place a **piece of graph paper** 
 After importing the scan into Inkscape:
 - verify that the grid dimensions match their real-world measurements  
 - confirm that the scan has not been scaled by the scanner software or driver  
-<img width="800" height="383" alt="image" src="https://github.com/user-attachments/assets/1a7436e5-dd2c-4c1e-9a4b-326e94d6e403" />
+<img width="387" height="794" alt="image" src="https://github.com/user-attachments/assets/9e832128-713e-4eec-9f3d-19af2f15d426" />
 
 
 This simple step makes it easy to detect and correct scaling errors before any vector tracing begins.
