@@ -18,7 +18,8 @@ The reference corset should:
 **Important note:**  
 A heavily worn corset **cannot be copied directly**. Top and bottom edges are often deformed by wear and must be redesigned later.
 
-In this project, a *No Line Libra 28”* corset was used as the reference.
+
+In this project, a [No Line Libra 28”](https://github.com/arsi-apli/corset-viewer/tree/master/patterns/Libra) corset was used as the reference.
 
 ---
 
