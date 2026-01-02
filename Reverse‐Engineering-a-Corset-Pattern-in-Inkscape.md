@@ -6,7 +6,7 @@ The goal is not to blindly copy an existing corset, but to extract its usable ge
 
 Although the process is demonstrated using a physically worn corset as the reference object, the same workflow can also be applied to:
 - digitizing paper patterns
-- reconstructing patterns from printed or scanned PDFs
+- reconstructing patterns from PDFs
 - refining existing digital patterns with unclear or degraded geometry
 
 In these cases, the reference is a 2D pattern source rather than a finished garment.  
