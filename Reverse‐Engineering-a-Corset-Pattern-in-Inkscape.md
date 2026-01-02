@@ -479,6 +479,8 @@ The workflow is iterative:
 3. The change is immediately reflected in the pseudo-3D view.
 
 This tight feedback loop allows fast visual evaluation of how 2D curve changes affect the perceived 3D silhouette.
+![top-bottom-edges](https://github.com/user-attachments/assets/a887179f-771b-454a-88cc-bc0164eba9c4)
+
 
 ---
 
@@ -526,26 +528,84 @@ At this point, the pattern is no longer a reconstruction, but a **new, controlle
 
 ---
 
-## 6. Redesigning Top and Bottom Edges
+## 6. Preparing the Paper Pattern
 
-Because the original corset was worn, the top and bottom edges **cannot be copied directly**.
+Once the combined SVG and top/bottom edges are finalized, the next step is to prepare a printable paper pattern.
 
-Instead:
-- a new top edge is designed based on:
-  - intended silhouette
-  - body anatomy
-  - panel orientation
-- the same applies to the bottom edge
+The goal of this step is to produce **rigid, dimensionally stable templates** that can be traced accurately onto fabric and reused multiple times.
 
-**Important observation:**
+---
 
-> In conical / inverted-triangle designs, apparent “breaks” in the 2D outline are expected.
+### Creating print layouts in Inkscape
 
-These are not errors, but a consequence of:
-- panels changing angle relative to the waist plane
-- valid slope transitions occurring **in seams**, not inside panels
+1. Create a new SVG document in Inkscape.
+2. Set the document size to **A4**.
+3. Copy individual panel groups from the combined SVG into this document.
+4. Arrange panels so that they fit within the printable area.
 
-Attempting to over-smooth these transitions usually introduces worse 3D distortion.
+In most cases, **two panels can fit on one A4 page**.  
+Longer panels (e.g. panel A) may need to be **rotated** to fit.
+
+> Note: Inkscape does not display printer margins. Always leave a safety offset from the page edges.
+
+---
+
+### Handling panels that do not fit on A4
+
+Some panels (commonly panel F, sometimes others) may not fit on A4 even when rotated.
+
+In this case:
+- Switch the document size to **A3**
+- Place the panel at full scale
+- Print on A3 paper
+
+After printing:
+- Trim the A3 print down to **A4 width**
+- Laminate it using **two A4 laminating pouches**
+
+When laminating:
+- Insert the second pouch **slightly underneath** the first one
+- Ensure overlap before feeding into the laminator
+- Feed carefully to avoid separation or jamming
+
+This method produces a rigid A4-sized template from an A3 print.
+
+---
+
+### Exporting and printing
+
+- Export the SVG as **PDF** at **600 DPI**
+- When printing the PDF:
+  - Disable any scaling options
+  - Select **“Print at original size” / “Actual size”**
+  - Do not use “Fit to page”
+
+Before printing the full set:
+- Perform a **test print**
+- Measure a known reference (e.g. calibration square or known panel dimension)
+- Verify that dimensions are correct
+
+---
+
+### Why A4 is preferred
+
+- Easy to laminate
+- Easy to store and reuse
+- Rigid laminated templates significantly improve:
+  - tracing accuracy
+  - cutting precision
+  - consistency between builds
+
+For complex or iterative projects, laminated paper patterns are strongly recommended.
+
+---
+
+### Result
+
+At the end of this step, you should have:
+- full-size, accurate paper templates
+- ready for tracing onto fabric
+- suitable for mock-up and final builds
 
 ---
 
