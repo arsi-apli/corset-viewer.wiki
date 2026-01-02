@@ -456,18 +456,73 @@ This combined document becomes the basis for:
 
 ---
 
-## 5. Waist Line as the Primary Reference
+## 5. Redesigning Top and Bottom Edges
 
-The waist line is the **single most important constraint** in the pattern.
+With all panels assembled into a single combined SVG and the waist line validated (see 4.10), the top and bottom edges can now be redesigned.
 
-Principles:
-- all panels are aligned to the waist line
-- the waist line should be as planar as possible
-- minor deviations caused by wear are corrected here
+At this stage, the waist line is considered **fixed** and must not be modified. All further changes apply only to the top and bottom geometry.
 
-Once the waist line is stabilized:
-- top and bottom edges can be redesigned independently
-- panel rotations in 3D become predictable
+---
+
+### Using Inkscape together with Corset Viewer
+
+For this step, it is recommended to work with **both tools simultaneously**:
+
+- Open the combined SVG in **Inkscape**
+- Open the same SVG file in **corset-viewer**
+- Switch corset-viewer to its **pseudo-3D visualization mode**
+
+The workflow is iterative:
+
+1. Modify the top or bottom curve in Inkscape.
+2. Save the SVG file.
+3. The change is immediately reflected in the pseudo-3D view.
+
+This tight feedback loop allows fast visual evaluation of how 2D curve changes affect the perceived 3D silhouette.
+
+---
+
+### Purpose and limitations of the pseudo-3D view
+
+The pseudo-3D visualization is intended as a **visual aid**, not a physical simulation.
+
+It helps to:
+- understand how panel angles interact
+- evaluate the overall silhouette
+- detect abrupt transitions or unwanted “breaks” between panels
+- compare different curve styles (hourglass vs. conical, smooth vs. aggressive)
+
+However, it is important to keep in mind:
+- fabric stiffness
+- bone behavior
+- lining thickness
+- binding and seam construction
+
+are **not** fully represented.
+
+Small deviations between the pseudo-3D preview and the final sewn corset are expected and normal.
+
+---
+
+### Practical approach
+
+- Adjust curves gradually and symmetrically where possible.
+- Focus on **continuity across panels**, not on individual panel perfection.
+- Avoid sharp inflection points unless they are intentional design features.
+- Recheck seam-length consistency after every meaningful adjustment.
+
+The goal is a visually coherent silhouette that can later be validated and refined through a mock-up.
+
+---
+
+### Result
+
+After completing this step, the combined SVG represents:
+- a finalized geometric pattern
+- ready for mock-up cutting
+- and further physical iteration
+
+At this point, the pattern is no longer a reconstruction, but a **new, controlled design derived from the original corset**.
 
 ---
 
