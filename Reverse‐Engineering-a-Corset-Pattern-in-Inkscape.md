@@ -212,7 +212,7 @@ Because the waist tape has a **constant width around the entire corset**, all me
 
 **Practical guideline:**
 - Differences up to **±1 mm** are usually acceptable
-- Larger deviations indicate a problem (panel deformation, tracing error, or incorrect midpoint placement)
+- Larger deviations indicate a problem (panel deformation, tracing error)
 
 Detecting this early makes it much easier to correct errors before assembling panels into a combined SVG.
 
