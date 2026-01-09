@@ -186,21 +186,36 @@ Each panel must contain **separate paths** with clear semantic meaning.
 
 ---
 
-## 4.4 Deriving the Waist Line
+### 4.4 Deriving the Waist Line
 
 To create a midpoint reference between two waist tape markers:
 
-1. Draw a short helper line between waist tape marks (Pen Tool)
-2. Select that helper line
-3. Use **Path → Insert Node** to add a node in the middle  
-   *(or double-click the segment)*
-This midpoint becomes the **waist reference point** for that seam.
-4. Enable snap mode
-4. Create waist line with Pen Tool (click to create start node, click to create end node, enter to finalize line)
+- Draw a short helper line between the two waist tape marks (Pen Tool)
+- Select that helper line
+- Use **Path → Insert Node** to add a node in the middle  
+  (alternatively, double-click the segment)
+- This midpoint becomes the waist reference point for that seam
+- Enable **Snap** mode
+- Create the waist line with the Pen Tool  
+  (click to create start node, click to create end node, press Enter to finalize the line)
+- Repeat for both left and right seams of the panel
 
+#### Verification using Measure Tool (important)
 
+Before proceeding, it is strongly recommended to verify the waist tape width:
 
-Repeat for both left and right seams.
+- Activate the **Measure Tool (M)**
+- Measure the distance between the two waist tape reference marks on each seam
+- The measured width should be approximately the same on all panels
+
+Because the waist tape has a **constant width around the entire corset**, all measured values should match within a small tolerance.
+
+**Practical guideline:**
+- Differences up to **±1 mm** are usually acceptable
+- Larger deviations indicate a problem (panel deformation, tracing error, or incorrect midpoint placement)
+
+Detecting this early makes it much easier to correct errors before assembling panels into a combined SVG.
+
 ![waist_line](https://github.com/user-attachments/assets/f475690b-4f73-4b41-9b18-e16fae65ae26)
 
 ---
