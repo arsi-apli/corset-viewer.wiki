@@ -405,6 +405,9 @@ Each panel **must be a single top-level group**.
 
 Each functional element of the panel must have a **unique and correctly named ID** so that Corset Viewer can recognize and interpret it.
 
+**A wizard has been added that allows visual assignment of element IDs.**
+![panelWizard](https://github.com/user-attachments/assets/c62a96de-449f-444a-80b4-eeefca209629)
+
 #### Example: Panel **C**
 
 | Element | ID |
