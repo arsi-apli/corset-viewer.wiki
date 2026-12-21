@@ -1,4 +1,3 @@
-# DIY Arm Warmers – Patterns & Sewing Guide
 
 ## Patterns
 
